@@ -163,7 +163,6 @@ pedido.agregar_observador(RegistroHistorico())
 ## 📝 Notas
 
 - El sistema actualmente simula el envío de notificaciones mediante impresión en consola
-- Los emojis mejoran la visualización de los diferentes tipos de notificaciones
 - El código sigue los principios SOLID y las mejores prácticas de Python
 
 ## 👨‍💻 Autor
